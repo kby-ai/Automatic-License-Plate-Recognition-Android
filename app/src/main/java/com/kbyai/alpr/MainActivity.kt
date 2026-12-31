@@ -40,11 +40,11 @@ class MainActivity : AppCompatActivity() {
         imgView = findViewById<View>(R.id.imageResult) as ImageView
 
         var ret = AlprSdk.setActivation(
-            "o0KjpoZaeHqarAF6N1qL76CVoJ4oP5L6OQg6pDw2kPXMRxkzrL1hyb8IkiPkAFTaaAOVtvMxgQElsY" + 
-                    "43tza5KZcT9CD+fxEHZvsfvsst/tAMOfq9U+Ypa8sHjQN6QCE5bCjw24CUdXWpRWWtLxRELoCoy38M" + 
-                    "bHzlhlAf6NN7ncof5faY7J1QnHP+Rt2Xw9shRCzDPuEQZm7TeNdVT7QFfvIrIsroHJfa/HIXUdjx6l" +
-                    "wAHc+4Wq3XgU8+bHY5mtq6rMR5Pz/Fu5iqNyfzTBMMMfyyjZNUVa+N90eX5NdARbLofkkK1fN4enBb" + 
-                    "d7tgnlEU7l2tx85BH4hEZGq8dnNmag=="
+            "vareZDQQJxnhtKXSpCdTTODaRSA4BNPsmlHO9WcUzb8hitT3A1qxt2K5NVQhEfJ5zxbHsoA0q4OA" + 
+                    "9lw3myXADWbAiZ+koLUrscXjsoW17OzFGkJby2UrpX77E2uAqAUrEtGEe0YsGUasLhobJpwrvDcc" + 
+                    "CkZtuNuyU0aVnKZuWP5OMlTF6tzfgxYzTPTiVyuk9ayFABym19OycNEDhTiaLGmC6hGRm5QdOEMD" + 
+                    "PmUTwN1VYxmxBbzPbV8PzTdUkD8ExQ7afvFKY2LjAygjlZWirWdZsZr7dnyyB37iNLvv0/BAQYj5" + 
+                    "stdg9P4vusDrCu2jhwL3B9nIrPLSsoHHUfuxxA=="
         )
 
         if (ret == 0) {
